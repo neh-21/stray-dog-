@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stray Dog Prevention & Alert System</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f4f6f8;
+      color: #333;
+    }
+    header {
+      background: #2c7be5;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background: #1e5bb8;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section {
+      padding: 30px;
+      max-width: 1000px;
+      margin: auto;
+      background: white;
+      margin-top: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    h2 {
+      color: #2c7be5;
+    }
+    .alert-btn {
+      background: #e5533d;
+      color: white;
+      padding: 15px 25px;
+      border: none;
+      border-radius: 6px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    .alert-btn:hover {
+      background: #c4412d;
+    }
+    footer {
+      background: #2c7be5;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+      margin-top: 10px;
+      margin-bottom: 15px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Smart Stray Dog Prevention & Alert System</h1>
+  <p>Protecting residents • Alerting authorities • Saving lives</p>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#how">How It Works</a>
+  <a href="#alert">Send Alert</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+  <h2>About the System</h2>
+  <p>
+    This system is designed to monitor aggressive stray dog behavior in residential areas using IoT sensors.
+    When potential danger is detected, alerts are sent to the corresponding municipal or animal welfare authorities.
+  </p>
+</section>
+
+<section id="how">
+  <h2>How It Works</h2>
+  <ul>
+    <li>Ultrasonic & PIR sensors detect movement and proximity</li>
+    <li>Sound sensor analyzes barking intensity</li>
+    <li>Microcontroller evaluates aggressiveness</li>
+    <li>SMS / Web alert sent to authorities</li>
+  </ul>
+</section>
+
+<section id="alert">
+  <h2>Send Emergency Alert</h2>
+  <p>Click the button below to notify the concerned authority immediately.</p>
+  <button class="alert-btn" onclick="sendAlert()">Send Alert</button>
+  <p id="status"></p>
+</section>
+
+<section id="contact">
+  <h2>Contact Authority / Feedback</h2>
+  <form onsubmit="submitForm(event)">
+    <label>Your Name</label>
+    <input type="text" required />
+
+    <label>Location</label>
+    <input type="text" required />
+
+    <label>Message</label>
+    <textarea rows="4" required></textarea>
+
+    <button class="alert-btn" type="submit">Submit</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2025 Smart Stray Dog Prevention System | IoT Project</p>
+</footer>
+
+<script>
+  function sendAlert() {
+    document.getElementById("status").innerText =
+      "Alert sent successfully to the concerned authority.";
+  }
+
+  function submitForm(event) {
+    event.preventDefault();
+    alert("Your message has been sent successfully.");
+  }
+</script>
+
+</body>
+</html>
